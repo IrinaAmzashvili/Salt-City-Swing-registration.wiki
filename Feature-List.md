@@ -1,4 +1,4 @@
-Classes-Salt City Swing is an app where users can browse, bookmark, and purchase tickets for local dance classes in Salt Lake City run by the non-profit organization Salt City Swing.
+Classes-Salt City Swing is an app where users can browse, like, and purchase tickets for local dance classes in Salt Lake City run by the non-profit organization Salt City Swing.
 
 - Classes
 - Tickets
