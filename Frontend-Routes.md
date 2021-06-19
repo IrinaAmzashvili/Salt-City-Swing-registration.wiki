@@ -15,8 +15,9 @@ This page displays all available, upcoming classes as well as a display banner a
 - GET /
 
 ### Individual Class Page
-This page displays available information for a specific class.
+This page displays available information for a specific class. If a logged in user chooses to purchase a ticket for the class, a modal will pop up requesting registration information.
 - GET /classes/:classId
+- POST /classes/:classId/:userId
 
 ## /user-profile
 
