@@ -1,12 +1,13 @@
 ## Class Categories
+All users may view a list of classes with category filters applied such as dance style and level without causing a refresh/redirect.
+- GET /api/classes/:category
 
 ## Liking classes
--
-    - POST /api/
-    - DELETE /api/classes/:id/
-
-## Admin Users
-view user info
+A logged in user may add a class to or remove a class from their liked list via a like button without causing a refresh/redirect.
+- POST /api/classes/:classId
+- DELETE /api/classes/classId
 
 ## Users
-viewing their upcoming classes, past classes, and likes
+A logged in user may view a list of their upcoming purchased classes, past purchased classes, and liked classes without causing a refresh/redirect.
+- GET /api/user/:userId/likes
+- GET /api/user/:userId/tickets
