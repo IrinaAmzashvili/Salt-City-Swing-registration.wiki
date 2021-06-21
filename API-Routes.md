@@ -11,3 +11,4 @@ A logged in user may add a class to or remove a class from their liked list via 
 A logged in user may view a list of their upcoming purchased classes, past purchased classes, and liked classes without causing a refresh/redirect.
 - GET /api/user/:userId/likes
 - GET /api/user/:userId/tickets
+- GET /api/user/:userId/past-tickets
