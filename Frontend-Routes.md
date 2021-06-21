@@ -19,7 +19,7 @@ This page displays available information for a specific class. If a logged in us
 - GET /classes/:classId
 - POST /classes/:classId/:userId
 
-## /user-profile
+## /user
 
 ### User profile page
 This page will display the logged in user's likes and upcoming and past purchased classes.
