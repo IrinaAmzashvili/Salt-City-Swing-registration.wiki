@@ -24,14 +24,14 @@ BONUS
 - All users can view all the available classes.
 - Only upcoming classes will be displayed.
 
-## 4. Tickets
+## 4. Registration
 
 - Logged in users can register for classes by purchasing tickets.
 - Logged in users can view their upcoming and past purchased classes.
 
-## 5. Categories
+## 5. Levels
 
-- All users can view a list of all available classes filtered by categories such as dance style and level.
+- All users can view a list of all available classes filtered by experience level.
 
 ## 6. Likes
 
